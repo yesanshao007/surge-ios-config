@@ -4,6 +4,12 @@
 
 仓库内的 [startup-ads-fork.conf](startup-ads-fork.conf) 以墨鱼 2026-08-29 的 `StartUpAds.conf` 为基线。取得原文件时使用 `User-Agent: surge`；原文件 SHA-256 为 `9a3443554fe38d94c1b65d648c89f408c87574c674d4a7f4550c758d5d75639b`。保留原作者署名与规则，仅移除已导致得物无法使用的重写及 `app.dewu.com` MITM 主机。原始规则来源：[墨鱼 StartUpAds.conf](https://ddgksf2013.top/rewrite/StartUpAds.conf)。
 
+### 后续维护顺序
+
+每次修改 fork 前，先以 `User-Agent: surge` 获取完整上游配置，比较 SHA-256、更新时间和规则差异。有上游更新时，先用新版上游完整覆盖工作区中的旧基线；再处理与 fork 的冲突，逐项恢复本地名称、发布地址和得物例外，并确认不会把得物拦截带入最终模块；最后才加入本次新增功能。不要只摘取上游的部分新规则，同时保留过时基线。覆盖和冲突处理均在本地完成，验证前不发布。
+
+冲突处理后重新生成 `.sgmodule`，核对规则数量及转换差异，运行 Surge 配置解析检查和仓库校验，再发布并核对 GitHub Raw；iPhone 安装与实际效果单独验收。上游引用的远程脚本可能在配置文件哈希不变时更新，更新前也要检查这些脚本的可达性与变化。若上游无更新，记录核对结果后继续本地功能修改。
+
 **Surge iOS 安装地址**（直接使用，无需 Script Hub）：
 
 ```text
