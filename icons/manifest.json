@@ -218,6 +218,14 @@
     "rights": "Official artwork by Proton AG, used for service identification"
   },
   {
+    "group": "Cloudflare",
+    "file": "policy/Cloudflare.png",
+    "source": "Hawaiine/Oasisic-Icons",
+    "source_path": "icons/Infrastructure/Cloudflare/Cloudflare.png",
+    "source_commit": "f0f3bc2a44616885682ee5f0e5921540b964e2d8",
+    "sha256": "facb70017b529765dfec9ccd327cf176e40654be81f0834bf6787a04183c8636"
+  },
+  {
     "group": "Microsoft",
     "file": "policy/Microsoft-rounded.png",
     "source": "Hawaiine/Oasisic-Icons",

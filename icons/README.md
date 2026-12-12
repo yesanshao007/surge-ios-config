@@ -1,10 +1,10 @@
 # Surge 策略组图标
 
-当前索引有 44 个条目，对应 44 个现用策略组，使用 43 个不同 PNG；`policy/` 共 58 个 PNG，其中 15 个是历史兼容资源。`Meta.png` 由 `Meta` 和独立的 `MetaAI` 组共用；旧 `Facebook.png` 已删除。配置通过各组的 `icon-url` 引用 `policy/` 下的路径；`surge-icon.json` 可作为 Surge 图标订阅索引。新增或替换图标按 [图标规范](STANDARD.md) 执行，逐项结果见 [审计记录](AUDIT-2026-11-01.md)。维护 GitHub 图标前，先核对并更新仓库内全部 README。
+当前索引有 45 个条目，对应 45 个现用策略组，使用 44 个不同 PNG；`policy/` 共 59 个 PNG，其中 15 个是历史兼容资源。`Meta.png` 由 `Meta` 和独立的 `MetaAI` 组共用；旧 `Facebook.png` 已删除。配置通过各组的 `icon-url` 引用 `policy/` 下的路径；`surge-icon.json` 可作为 Surge 图标订阅索引。新增或替换图标按 [图标规范](STANDARD.md) 执行，逐项结果见 [审计记录](AUDIT-2026-11-01.md)。维护 GitHub 图标前，先核对并更新仓库内全部 README。
 
 ## 来源与许可
 
-- [Oasisic-Icons](https://github.com/Hawaiine/Oasisic-Icons/tree/f0f3bc2a44616885682ee5f0e5921540b964e2d8)：MIT；收录品牌及系统图标，包括 Perplexity 和 Grok 的 512×512 透明圆角原图。`Meta.png` 从原图制作透明圆角底板。保留 [许可证](licenses/Oasisic-Icons-MIT.txt)。
+- [Oasisic-Icons](https://github.com/Hawaiine/Oasisic-Icons/tree/f0f3bc2a44616885682ee5f0e5921540b964e2d8)：MIT；收录品牌及系统图标，包括 Perplexity、Grok 和 Cloudflare 的 512×512 透明圆角原图。`Meta.png` 从原图制作透明圆角底板。保留 [许可证](licenses/Oasisic-Icons-MIT.txt)。
 - [IconLibrary](https://github.com/sooyaaabo/IconLibrary/blob/28797e60bb95e3faeb956de10a0391baec5b74eb/App/AppleIntelligence-01.png) 提供 `AppleAI` 的 256×256 透明圆角图标，原图沿用，保留 [MIT 许可证](licenses/IconLibrary-MIT.txt)。
 - `Proton` 使用 [Proton 官网清单](https://proton.me/site.webmanifest)中的 [512×512 透明图标](https://proton.me/favicons/android-chrome-512x512.png)，原图未修改。图标权利归 Proton AG 所有，仅用于识别该服务。
 - [Tabler Icons](https://github.com/tabler/tabler-icons/tree/ed177a085b652fe04ec4f37ced867c94621e7840)：MIT；从 SVG 调整描边颜色和粗细，渲染为 256×256 PNG，用于通用组。保留 [许可证](licenses/Tabler-Icons-MIT.txt)。

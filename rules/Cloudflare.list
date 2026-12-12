@@ -1,0 +1,21 @@
+# NAME: Cloudflare
+# PURPOSE: Cloudflare dashboard, API, first-party websites and status
+# FORMAT: ruleset-v1
+# UPDATED: 2026-12-12
+# SOURCE: https://developers.cloudflare.com/cloudflare-one/traffic-controls/global-policies/ ; https://developers.cloudflare.com/ ; https://speed.cloudflare.com/
+# NOTE: Keep shared CDN hosts, DNS, WARP, connectivity checks, Radar, OpenAI and AppleAI on existing policies.
+
+DOMAIN,cloudflare.com
+DOMAIN,dash.teams.cloudflare.com
+DOMAIN,help.one.cloudflare.com
+DOMAIN,help.teams.cloudflare.com
+DOMAIN,speed.cloudflare.com
+DOMAIN-SUFFIX,api.cloudflare.com
+DOMAIN-SUFFIX,blog.cloudflare.com
+DOMAIN-SUFFIX,cloudflarestatus.com
+DOMAIN-SUFFIX,community.cloudflare.com
+DOMAIN-SUFFIX,dash.cloudflare.com
+DOMAIN-SUFFIX,developers.cloudflare.com
+DOMAIN-SUFFIX,domains.cloudflare.com
+DOMAIN-SUFFIX,support.cloudflare.com
+DOMAIN-SUFFIX,www.cloudflare.com
