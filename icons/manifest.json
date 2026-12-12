@@ -209,6 +209,15 @@
     "sha256": "a88fe9bb22c57158a255325ea4fad57360faabd2559dde058dbb57b59db2a1bb"
   },
   {
+    "group": "Proton",
+    "file": "policy/Proton.png",
+    "source": "Proton AG",
+    "source_path": "https://proton.me/favicons/android-chrome-512x512.png",
+    "source_commit": null,
+    "sha256": "cfbc2ea64217e47f8f4840706239dc7a650fef6525d3f463031e34b4d9c1c7fc",
+    "rights": "Official artwork by Proton AG, used for service identification"
+  },
+  {
     "group": "Microsoft",
     "file": "policy/Microsoft-rounded.png",
     "source": "Hawaiine/Oasisic-Icons",

@@ -1,6 +1,6 @@
 # 规则集格式（ruleset-v1）
 
-本目录的 `.list` 文件一文件一目的，不写策略名。主配置负责把文件绑定到策略组。2026-11-01 统一了原有 32 个文件的格式；清理闲置 DMM 兼容文件后为 31 个。2026-11-03 将旧 `Facebook.list` 整合为 `Meta.list`，现有仍为 31 个。2026-12-12 拆出 `MetaAI.list` 后为 32 个，同日新增 `Perplexity.list`、`Grok.list` 和 `AppleAI.list` 后为 35 个。DMM 核心域位于 iOS 核心配置的内联 `Rule-JP`，不再有独立公共规则集。
+本目录的 `.list` 文件一文件一目的，不写策略名。主配置负责把文件绑定到策略组。2026-11-01 统一了原有 32 个文件的格式；清理闲置 DMM 兼容文件后为 31 个。2026-11-03 将旧 `Facebook.list` 整合为 `Meta.list`，现有仍为 31 个。2026-12-12 拆出 `MetaAI.list` 后为 32 个，同日新增 `Perplexity.list`、`Grok.list`、`AppleAI.list` 和 `Proton.list` 后为 36 个。DMM 核心域位于 iOS 核心配置的内联 `Rule-JP`，不再有独立公共规则集。
 
 ```text
 # NAME: Service Name
@@ -35,3 +35,5 @@ IP-CIDR,192.0.2.0/24,no-resolve
 `Grok.list` 在 `X.list` 之前匹配 `grok.com`、`x.ai` 及其子域，交给「人工智能」分类下的 `Grok` 组。旧配置仍可通过 `X.list` 匹配这两个域名。共用的 `x.com`、`twitter.com` 和 `twimg.com` 仍归 `X`，因此 X 应用内使用共用接口的 Grok 请求可能仍走 `X`。参见 [Grok 官方介绍](https://x.ai/grok) 和 [X 帮助中心](https://help.x.com/en/using-x/about-grok)。
 
 `AppleAI.list` 在 `Apple.list` 之前匹配[苹果官方网络要求](https://support.apple.com/101555)列出的 3 个私有云计算主机和 1 个 Apple Intelligence 扩展主机，绑定「人工智能」分类下的 `AppleAI` 组。旧配置可继续通过 `Apple.list` 匹配这 4 个主机。Siri、听写、搜索与 iCloud 仍归 `Apple`，`humb.apple.com` 保留在 [OpenAI 网络清单](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps)对应的 `OpenAI.list` 中。设备本地推理不产生可分流的云端请求。
+
+`Proton.list` 把原香港地区规则中的 `proton.me`、`protonmail.ch` 和其他已核对的服务域名统一交给「平台工具」下的 `Proton` 组，覆盖账户、Mail、Calendar、Drive、Docs、Pass、Wallet、Meet、Lumo、VPN 网站与 API，以及 [SimpleLogin 别名服务](https://proton.me/pass/aliases)。参见 [Proton 账户入口](https://proton.me/support/open-account-settings)、[客户端域名清单](https://github.com/ProtonMail/WebClients/blob/644da7ea392dc3df851b1777c9a7cba40737a643/packages/shared/lib/constants.ts#L1042) 和 [Pass 网络要求](https://proton.me/support/pass-deploy-behind-firewall)。不按服务商 IP 段或域名关键词匹配，直接连接服务器 IP 的 VPN 隧道不在此规则集覆盖范围内。

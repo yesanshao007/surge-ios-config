@@ -1,0 +1,19 @@
+# NAME: Proton
+# PURPOSE: Proton accounts, applications, service assets, VPN and SimpleLogin
+# FORMAT: ruleset-v1
+# UPDATED: 2026-12-12
+# SOURCE: https://proton.me/support/open-account-settings ; https://github.com/ProtonMail/WebClients/blob/644da7ea392dc3df851b1777c9a7cba40737a643/packages/shared/lib/constants.ts#L1042 ; https://proton.me/pass/aliases
+# NOTE: protondrive.com redirects to proton.me/drive. Proton and Proton VPN use protonweb.com for assets.
+# NOTE: Domain rules do not cover VPN tunnels connected directly to IP addresses.
+
+DOMAIN-SUFFIX,pm.me
+DOMAIN-SUFFIX,proton.me
+DOMAIN-SUFFIX,protondrive.com
+DOMAIN-SUFFIX,protonmail.ch
+DOMAIN-SUFFIX,protonmail.com
+DOMAIN-SUFFIX,protonstatus.com
+DOMAIN-SUFFIX,protonvpn.ch
+DOMAIN-SUFFIX,protonvpn.com
+DOMAIN-SUFFIX,protonvpn.net
+DOMAIN-SUFFIX,protonweb.com
+DOMAIN-SUFFIX,simplelogin.io
