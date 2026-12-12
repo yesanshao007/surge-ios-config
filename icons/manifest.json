@@ -353,6 +353,14 @@
     "sha256": "aea707f838d8aff72ab52a87f27afa6572fe2c144877b4fe26dc7caf353abb92"
   },
   {
+    "group": "AppleAI",
+    "file": "policy/AppleAI.png",
+    "source": "sooyaaabo/IconLibrary",
+    "source_path": "App/AppleIntelligence-01.png",
+    "source_commit": "28797e60bb95e3faeb956de10a0391baec5b74eb",
+    "sha256": "165112321cce632e45649e11c62156837394b315e87a013837463d55c8972084"
+  },
+  {
     "group": "Nodes",
     "file": "policy/Nodes.png",
     "source": "tabler/tabler-icons",

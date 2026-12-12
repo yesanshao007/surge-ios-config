@@ -1,8 +1,9 @@
 # NAME: Apple
 # PURPOSE: service-specific routing
 # FORMAT: ruleset-v1
-# UPDATED: 2026-11-01
+# UPDATED: 2026-12-12
 # SOURCE: https://support.apple.com/101555
+# NOTE: Retain Apple Intelligence coverage for older profiles. New profiles match AppleAI.list first.
 
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com

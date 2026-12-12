@@ -1,0 +1,11 @@
+# NAME: Apple Intelligence
+# PURPOSE: Private Cloud Compute and Apple Intelligence Extensions
+# FORMAT: ruleset-v1
+# UPDATED: 2026-12-12
+# SOURCE: https://support.apple.com/101555
+# NOTE: Keep Siri, dictation and search in Apple.list.
+
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cp4.cloudflare.com
