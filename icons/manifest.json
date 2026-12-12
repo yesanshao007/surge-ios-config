@@ -337,6 +337,14 @@
     "sha256": "b4d0ad850888b0298ef37de633ec279b4baf365066de716e5abef3e4ef0e68df"
   },
   {
+    "group": "Perplexity",
+    "file": "policy/Perplexity.png",
+    "source": "Hawaiine/Oasisic-Icons",
+    "source_path": "icons/AI/Perplexity/Perplexity.png",
+    "source_commit": "f0f3bc2a44616885682ee5f0e5921540b964e2d8",
+    "sha256": "602ffd71107ca6c007d0f7cfba345b508e83e6606a2730f43f3c724f313062db"
+  },
+  {
     "group": "Nodes",
     "file": "policy/Nodes.png",
     "source": "tabler/tabler-icons",

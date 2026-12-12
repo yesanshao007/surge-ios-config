@@ -1,0 +1,8 @@
+# NAME: Perplexity
+# PURPOSE: Perplexity web, API and short-link routing
+# FORMAT: ruleset-v1
+# UPDATED: 2026-12-12
+# SOURCE: https://www.perplexity.ai/contact-sales
+
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,pplx.ai
