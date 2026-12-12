@@ -345,6 +345,14 @@
     "sha256": "602ffd71107ca6c007d0f7cfba345b508e83e6606a2730f43f3c724f313062db"
   },
   {
+    "group": "Grok",
+    "file": "policy/Grok.png",
+    "source": "Hawaiine/Oasisic-Icons",
+    "source_path": "icons/SpaceXAI/xAI/Grok/Grok.png",
+    "source_commit": "f0f3bc2a44616885682ee5f0e5921540b964e2d8",
+    "sha256": "aea707f838d8aff72ab52a87f27afa6572fe2c144877b4fe26dc7caf353abb92"
+  },
+  {
     "group": "Nodes",
     "file": "policy/Nodes.png",
     "source": "tabler/tabler-icons",

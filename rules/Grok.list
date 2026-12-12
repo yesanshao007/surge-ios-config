@@ -1,0 +1,9 @@
+# NAME: Grok
+# PURPOSE: Grok and xAI dedicated-domain routing
+# FORMAT: ruleset-v1
+# UPDATED: 2026-12-12
+# SOURCE: https://x.ai/grok ; https://help.x.com/en/using-x/about-grok
+# NOTE: Shared X endpoints stay in X.list.
+
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
