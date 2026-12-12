@@ -1,0 +1,10 @@
+# NAME: Meta AI
+# PURPOSE: Meta AI and Llama dedicated-domain routing
+# FORMAT: ruleset-v1
+# UPDATED: 2026-12-12
+# SOURCE: https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/ ; https://ai.meta.com/meta-ai/ ; https://www.llama.com/
+# NOTE: Shared Meta login, Graph API and CDN endpoints stay in Meta.list.
+
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,meta.ai

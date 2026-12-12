@@ -270,6 +270,15 @@
     "render": "transparent rounded tile from upstream 512px PNG"
   },
   {
+    "group": "MetaAI",
+    "file": "policy/Meta.png",
+    "source": "Hawaiine/Oasisic-Icons",
+    "source_path": "icons/Meta/Meta/Meta.png",
+    "source_commit": "f0f3bc2a44616885682ee5f0e5921540b964e2d8",
+    "sha256": "8a207c8ffa711acbaef317ea9d2eee10d5fb97396bb4176323ac5c0c90172e2f",
+    "render": "transparent rounded tile from upstream 512px PNG"
+  },
+  {
     "group": "Discord",
     "file": "policy/Discord.png",
     "source": "Hawaiine/Oasisic-Icons",

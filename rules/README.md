@@ -1,6 +1,6 @@
 # 规则集格式（ruleset-v1）
 
-本目录的 `.list` 文件一文件一目的，不写策略名。主配置负责把文件绑定到策略组。2026-11-01 统一了原有 32 个文件的格式；清理闲置 DMM 兼容文件后为 31 个。2026-11-03 将旧 `Facebook.list` 整合为 `Meta.list`，现有仍为 31 个。DMM 核心域位于 iOS 核心配置的内联 `Rule-JP`，不再有独立公共规则集。
+本目录的 `.list` 文件一文件一目的，不写策略名。主配置负责把文件绑定到策略组。2026-11-01 统一了原有 32 个文件的格式；清理闲置 DMM 兼容文件后为 31 个。2026-11-03 将旧 `Facebook.list` 整合为 `Meta.list`，现有仍为 31 个。2026-12-12 拆出 `MetaAI.list` 后为 32 个。DMM 核心域位于 iOS 核心配置的内联 `Rule-JP`，不再有独立公共规则集。
 
 ```text
 # NAME: Service Name
@@ -27,3 +27,5 @@ IP-CIDR,192.0.2.0/24,no-resolve
 `IPQualityTest.list` 与 `custom-direct.list` 是历史公共文件；当前 iOS/Mac 主配置使用对应内联规则集。这两份文件已整理格式，但不能把它们计入当前设备的规则覆盖。
 
 `Meta.list` 统一承接 Facebook、Instagram、Threads、WhatsApp、Messenger、Quest/Oculus 和 Meta 自身的已核对域名。旧 `Facebook.list` 已删除；使用旧 Raw URL 的配置需要更新到 `Meta.list`。
+
+`MetaAI.list` 承接 `meta.ai`、`ai.meta.com` 和 `llama.com` 及其子域，绑定独立的 `MetaAI` 组，并在通用 `Meta.list` 之前匹配。旧 `Meta.list` 暂留 `meta.ai` 供尚未迁移的客户端兜底，新配置依靠规则优先级拆分；`ai.meta.com` 通过更具体的规则优先于 `meta.com`。范围依据 [Meta AI 官方介绍](https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/)、[AI at Meta](https://ai.meta.com/meta-ai/) 和 [Llama 官方入口](https://www.llama.com/)。Facebook、Instagram、WhatsApp 等共用的登录、Graph API 与 CDN 仍归 `Meta`；不能据此保证这些 App 内的 AI 对话全部走 `MetaAI`。

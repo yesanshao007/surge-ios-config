@@ -1,6 +1,6 @@
 # Surge 策略组图标
 
-当前索引为 39 个图标，分别对应 39 个现用策略组；`policy/` 共 54 个 PNG，其中 15 个是历史兼容资源。`Meta.png` 对应整合后的 Meta 服务组；旧 `Facebook.png` 已删除。配置通过各组的 `icon-url` 引用 `policy/` 下的路径；`surge-icon.json` 可作为 Surge 图标订阅索引。新增或替换图标按 [图标规范](STANDARD.md) 执行，逐项结果见 [审计记录](AUDIT-2026-11-01.md)。维护 GitHub 图标前，先核对并更新仓库内全部 README。
+当前索引有 40 个条目，对应 40 个现用策略组，使用 39 个不同 PNG；`policy/` 共 54 个 PNG，其中 15 个是历史兼容资源。`Meta.png` 由 `Meta` 和独立的 `MetaAI` 组共用；旧 `Facebook.png` 已删除。配置通过各组的 `icon-url` 引用 `policy/` 下的路径；`surge-icon.json` 可作为 Surge 图标订阅索引。新增或替换图标按 [图标规范](STANDARD.md) 执行，逐项结果见 [审计记录](AUDIT-2026-11-01.md)。维护 GitHub 图标前，先核对并更新仓库内全部 README。
 
 ## 来源与许可
 
