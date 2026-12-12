@@ -226,6 +226,14 @@
     "sha256": "facb70017b529765dfec9ccd327cf176e40654be81f0834bf6787a04183c8636"
   },
   {
+    "group": "AWS",
+    "file": "policy/AWS.png",
+    "source": "Hawaiine/Oasisic-Icons",
+    "source_path": "icons/Amazon/AWS/AWS.png",
+    "source_commit": "f0f3bc2a44616885682ee5f0e5921540b964e2d8",
+    "sha256": "0421df17c9e41cf2a808d71ded9bc2adaba184306cbf2725db831faab463108e"
+  },
+  {
     "group": "Microsoft",
     "file": "policy/Microsoft-rounded.png",
     "source": "Hawaiine/Oasisic-Icons",

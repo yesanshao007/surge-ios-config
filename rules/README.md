@@ -1,6 +1,6 @@
 # 规则集格式（ruleset-v1）
 
-本目录的 `.list` 文件一文件一目的，不写策略名。主配置负责把文件绑定到策略组。2026-11-01 统一了原有 32 个文件的格式；清理闲置 DMM 兼容文件后为 31 个。2026-11-03 将旧 `Facebook.list` 整合为 `Meta.list`，现有仍为 31 个。2026-12-12 拆出 `MetaAI.list` 后为 32 个，同日新增 `Perplexity.list`、`Grok.list`、`AppleAI.list`、`Proton.list` 和 `Cloudflare.list` 后为 37 个。DMM 核心域位于 iOS 核心配置的内联 `Rule-JP`，不再有独立公共规则集。
+本目录的 `.list` 文件一文件一目的，不写策略名。主配置负责把文件绑定到策略组。2026-11-01 统一了原有 32 个文件的格式；清理闲置 DMM 兼容文件后为 31 个。2026-11-03 将旧 `Facebook.list` 整合为 `Meta.list`，现有仍为 31 个。2026-12-12 拆出 `MetaAI.list` 后为 32 个，同日新增 `Perplexity.list`、`Grok.list`、`AppleAI.list`、`Proton.list`、`Cloudflare.list` 和 `AWS.list` 后为 38 个。DMM 核心域位于 iOS 核心配置的内联 `Rule-JP`，不再有独立公共规则集。
 
 ```text
 # NAME: Service Name
@@ -39,3 +39,5 @@ IP-CIDR,192.0.2.0/24,no-resolve
 `Proton.list` 把原香港地区规则中的 `proton.me`、`protonmail.ch` 和其他已核对的服务域名统一交给「平台工具」下的 `Proton` 组，覆盖账户、Mail、Calendar、Drive、Docs、Pass、Wallet、Meet、Lumo、VPN 网站与 API，以及 [SimpleLogin 别名服务](https://proton.me/pass/aliases)。参见 [Proton 账户入口](https://proton.me/support/open-account-settings)、[客户端域名清单](https://github.com/ProtonMail/WebClients/blob/644da7ea392dc3df851b1777c9a7cba40737a643/packages/shared/lib/constants.ts#L1042) 和 [Pass 网络要求](https://proton.me/support/pass-deploy-behind-firewall)。不按服务商 IP 段或域名关键词匹配，直接连接服务器 IP 的 VPN 隧道不在此规则集覆盖范围内。
 
 `Cloudflare.list` 绑定「平台工具」中的 `Cloudflare` 组，覆盖官网、控制台、Zero Trust 管理入口、API、开发文档、域名注册、社区、博客、支持、测速和状态页。范围参考 [Cloudflare One 官方主机清单](https://developers.cloudflare.com/cloudflare-one/traffic-controls/global-policies/) 和 [开发者网站](https://developers.cloudflare.com/)。保留 `cp.cloudflare.com` 的直连、Radar 的 IP 质量检测、OpenAI 的验证服务及 AppleAI 的中继策略。只匹配指定服务域名，不按整个 `cloudflare.com`、CDN 地址段或 ASN 分流。客户站点、Workers 和 Pages 托管域、DNS 解析及 WARP 隧道沿用原规则。
+
+`AWS.list` 在 `Amazon.list` 之前匹配「平台工具」中的 `AWS` 组。官网、控制台、登录、静态资源、账单和 Lightsail 管理入口可独立选路，亚马逊购物仍归 `Amazon`。依据 [AWS 登录域名清单](https://docs.aws.amazon.com/signin/latest/userguide/allowlist-domains.html)、[Lightsail 区域端点](https://docs.aws.amazon.com/lightsail/latest/userguide/access-lightsail.html)、[账单与成本管理](https://docs.aws.amazon.com/general/latest/gr/billing.html) 和 [STS 端点](https://docs.aws.amazon.com/general/latest/gr/sts.html) 核对。Lightsail 按官方区域表逐项列出常规和双栈 API，端点新增时需复核。身份服务重点覆盖全球入口、东京和弗吉尼亚北部。不整域匹配 `amazonaws.com`、`api.aws`、`cloudfront.net`，也不按 AWS 地址段匹配。S3 存储桶、CloudFront 分发和实例自身的连接继续按原规则处理，仅对登录所需的特定 S3 主机单独匹配。

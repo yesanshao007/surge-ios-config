@@ -106,6 +106,10 @@
       "url": "https://raw.githubusercontent.com/yesanshao007/surge-ios-config/main/icons/policy/Cloudflare.png"
     },
     {
+      "name": "AWS",
+      "url": "https://raw.githubusercontent.com/yesanshao007/surge-ios-config/main/icons/policy/AWS.png"
+    },
+    {
       "name": "Microsoft",
       "url": "https://raw.githubusercontent.com/yesanshao007/surge-ios-config/main/icons/policy/Microsoft-rounded.png"
     },

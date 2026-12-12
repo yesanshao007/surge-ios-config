@@ -1,0 +1,84 @@
+# NAME: AWS
+# PURPOSE: AWS console, sign-in, billing, selected identity APIs and Lightsail management
+# FORMAT: ruleset-v1
+# UPDATED: 2026-12-12
+# SOURCE: https://docs.aws.amazon.com/signin/latest/userguide/allowlist-domains.html
+# SOURCE-LIGHTSAIL: https://docs.aws.amazon.com/lightsail/latest/userguide/access-lightsail.html
+# SOURCE-BILLING: https://docs.aws.amazon.com/general/latest/gr/billing.html
+# SOURCE-IDENTITY: https://docs.aws.amazon.com/general/latest/gr/sts.html
+# NOTE: Match before Amazon.list. Keep shared hosting, public cloud ranges and instance addresses out.
+# NOTE: Lightsail uses exact regional endpoints. Review both hostname formats when adding regions.
+
+DOMAIN,amcs-captcha-prod-us-east-1.s3.dualstack.us-east-1.amazonaws.com
+DOMAIN,billing.us-east-1.api.aws
+DOMAIN,budgets.amazonaws.com
+DOMAIN,budgets.us-east-1.api.aws
+DOMAIN,ce.us-east-1.amazonaws.com
+DOMAIN,ce.us-east-1.api.aws
+DOMAIN,freetier.us-east-1.api.aws
+DOMAIN,iam.amazonaws.com
+DOMAIN,lightsail.ap-east-1.amazonaws.com
+DOMAIN,lightsail.ap-east-1.api.aws
+DOMAIN,lightsail.ap-northeast-1.amazonaws.com
+DOMAIN,lightsail.ap-northeast-1.api.aws
+DOMAIN,lightsail.ap-northeast-2.amazonaws.com
+DOMAIN,lightsail.ap-northeast-2.api.aws
+DOMAIN,lightsail.ap-south-1.amazonaws.com
+DOMAIN,lightsail.ap-south-1.api.aws
+DOMAIN,lightsail.ap-southeast-1.amazonaws.com
+DOMAIN,lightsail.ap-southeast-1.api.aws
+DOMAIN,lightsail.ap-southeast-2.amazonaws.com
+DOMAIN,lightsail.ap-southeast-2.api.aws
+DOMAIN,lightsail.ap-southeast-3.amazonaws.com
+DOMAIN,lightsail.ap-southeast-3.api.aws
+DOMAIN,lightsail.ap-southeast-5.amazonaws.com
+DOMAIN,lightsail.ap-southeast-5.api.aws
+DOMAIN,lightsail.ca-central-1.amazonaws.com
+DOMAIN,lightsail.ca-central-1.api.aws
+DOMAIN,lightsail.eu-central-1.amazonaws.com
+DOMAIN,lightsail.eu-central-1.api.aws
+DOMAIN,lightsail.eu-north-1.amazonaws.com
+DOMAIN,lightsail.eu-north-1.api.aws
+DOMAIN,lightsail.eu-south-2.amazonaws.com
+DOMAIN,lightsail.eu-south-2.api.aws
+DOMAIN,lightsail.eu-west-1.amazonaws.com
+DOMAIN,lightsail.eu-west-1.api.aws
+DOMAIN,lightsail.eu-west-2.amazonaws.com
+DOMAIN,lightsail.eu-west-2.api.aws
+DOMAIN,lightsail.eu-west-3.amazonaws.com
+DOMAIN,lightsail.eu-west-3.api.aws
+DOMAIN,lightsail.sa-east-1.amazonaws.com
+DOMAIN,lightsail.sa-east-1.api.aws
+DOMAIN,lightsail.us-east-1.amazonaws.com
+DOMAIN,lightsail.us-east-1.api.aws
+DOMAIN,lightsail.us-east-2.amazonaws.com
+DOMAIN,lightsail.us-east-2.api.aws
+DOMAIN,lightsail.us-west-2.amazonaws.com
+DOMAIN,lightsail.us-west-2.api.aws
+DOMAIN,oidc.ap-northeast-1.amazonaws.com
+DOMAIN,oidc.ap-northeast-1.api.aws
+DOMAIN,oidc.us-east-1.amazonaws.com
+DOMAIN,oidc.us-east-1.api.aws
+DOMAIN,opfcaptcha-prod.s3.amazonaws.com
+DOMAIN,portal.sso.ap-northeast-1.amazonaws.com
+DOMAIN,portal.sso.ap-northeast-1.api.aws
+DOMAIN,portal.sso.us-east-1.amazonaws.com
+DOMAIN,portal.sso.us-east-1.api.aws
+DOMAIN,signin.ap-northeast-1.api.aws
+DOMAIN,signin.us-east-1.api.aws
+DOMAIN,sso.ap-northeast-1.amazonaws.com
+DOMAIN,sso.ap-northeast-1.api.aws
+DOMAIN,sso.us-east-1.amazonaws.com
+DOMAIN,sso.us-east-1.api.aws
+DOMAIN,sts.amazonaws.com
+DOMAIN,sts.ap-northeast-1.amazonaws.com
+DOMAIN,sts.ap-northeast-1.api.aws
+DOMAIN,sts.us-east-1.amazonaws.com
+DOMAIN,sts.us-east-1.api.aws
+DOMAIN,view.awsapps.com
+DOMAIN-SUFFIX,aws.amazon.com
+DOMAIN-SUFFIX,awsstatic.com
+DOMAIN-SUFFIX,console.aws.a2z.com
+DOMAIN-SUFFIX,console.aws.com
+DOMAIN-SUFFIX,signin.aws
+DOMAIN-SUFFIX,sso.amazonaws.com
