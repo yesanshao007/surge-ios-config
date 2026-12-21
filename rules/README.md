@@ -28,7 +28,7 @@ IP-CIDR,192.0.2.0/24,no-resolve
 
 `Meta.list` 统一承接 Facebook、Instagram、Threads、WhatsApp、Messenger、Quest/Oculus 和 Meta 自身的已核对域名。旧 `Facebook.list` 已删除；使用旧 Raw URL 的配置需要更新到 `Meta.list`。
 
-`MetaAI.list` 承接 [Muse](https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/) 的 `muse.ai`，以及 `meta.ai`、`ai.meta.com` 和 `llama.com`，均含子域，绑定独立的 `MetaAI` 组，并在通用 `Meta.list` 之前匹配。旧 `Meta.list` 暂留 `meta.ai` 供尚未迁移的客户端兜底，新配置依靠规则优先级拆分；`ai.meta.com` 通过更具体的规则优先于 `meta.com`。范围依据 [Meta AI 官方介绍](https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/)、[AI at Meta](https://ai.meta.com/meta-ai/) 和 [Llama 官方入口](https://www.llama.com/)。Facebook、Instagram、WhatsApp 等共用的登录、Graph API 与 CDN 仍归 `Meta`；不能据此保证这些 App 内的 AI 对话全部走 `MetaAI`。
+`MetaAI.list` 承接 [Muse](https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/) 的 `muse.ai` 和 `metaaivm.com`，以及 `meta.ai`、`ai.meta.com` 和 `llama.com`，均含子域，绑定独立的 `MetaAI` 组，并在通用 `Meta.list` 之前匹配。旧 `Meta.list` 暂留 `meta.ai` 供尚未迁移的客户端兜底，新配置依靠规则优先级拆分；`ai.meta.com` 通过更具体的规则优先于 `meta.com`。`metaaivm.com` 用于 Muse 的云端会话，依据客户端请求、权威 DNS 和 [MetaCubeX 规则集](https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/classical/meta-ai.list)交叉核对。其余范围依据 [Meta AI 官方介绍](https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/)、[AI at Meta](https://ai.meta.com/meta-ai/) 和 [Llama 官方入口](https://www.llama.com/)。Facebook、Instagram、WhatsApp 等共用的登录、Graph API 与 CDN 仍归 `Meta`；不能据此保证这些 App 内的 AI 对话全部走 `MetaAI`。
 
 `Perplexity.list` 将原美国地区规则中的 `perplexity.ai` 和 `pplx.ai` 及其子域交给「人工智能」分类下的独立 `Perplexity` 策略组，覆盖官网、API 和官方短链接。域名依据见 [Perplexity 官方页面](https://www.perplexity.ai/contact-sales)。短链接跳转到其他网站后，目标域名仍按各自规则分流。
 
