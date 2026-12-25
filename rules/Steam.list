@@ -1,7 +1,7 @@
 # NAME: Steam
 # PURPOSE: service-specific routing
 # FORMAT: ruleset-v1
-# UPDATED: 2026-11-01
+# UPDATED: 2026-12-25
 # SOURCE: https://help.steampowered.com/en/faqs/view/2EA8-4D75-DA21-31EB
 # NOTE: official source covers core service domains; dedicated CDN names remain candidates
 
@@ -41,7 +41,6 @@ DOMAIN-SUFFIX,steampipe-kr.akamaized.net
 DOMAIN-SUFFIX,steampipe-partner.akamaized.net
 DOMAIN-SUFFIX,steampipe.akamaized.net
 DOMAIN-SUFFIX,steampowered.com
-DOMAIN-SUFFIX,steamstat.us
 DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,steamstore-a.akamaihd.net
 DOMAIN-SUFFIX,steamusercontent-a.akamaihd.net

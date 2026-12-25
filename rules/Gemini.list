@@ -1,10 +1,11 @@
 # NAME: Gemini
 # PURPOSE: service-specific routing
 # FORMAT: ruleset-v1
-# UPDATED: 2026-11-01
-# SOURCE: https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge/Gemini
+# UPDATED: 2026-12-25
+# SOURCE: https://aistudio.google.com/docs/api-key ; https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge/Gemini
 
 DOMAIN,ai.google.dev
+DOMAIN,aistudio.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,generativelanguage.googleapis.com
 DOMAIN,jnn-pa.googleapis.com

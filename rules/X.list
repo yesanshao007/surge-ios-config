@@ -1,7 +1,7 @@
 # NAME: X
 # PURPOSE: service-specific routing
 # FORMAT: ruleset-v1
-# UPDATED: 2026-12-12
+# UPDATED: 2026-12-25
 # SOURCE: https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge/Twitter
 # NOTE: Keep grok.com and x.ai for older profiles. New profiles match Grok.list first.
 
@@ -23,7 +23,6 @@ DOMAIN-SUFFIX,twitter.jp
 DOMAIN-SUFFIX,twittercommunity.com
 DOMAIN-SUFFIX,twitterflightschool.com
 DOMAIN-SUFFIX,twitterinc.com
-DOMAIN-SUFFIX,twitteroauth.com
 DOMAIN-SUFFIX,twitterstat.us
 DOMAIN-SUFFIX,twtrdns.net
 DOMAIN-SUFFIX,twttr.com

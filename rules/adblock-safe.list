@@ -1,9 +1,14 @@
 # NAME: AdBlock Safe
 # PURPOSE: conservative advertising block
 # FORMAT: ruleset-v1
-# UPDATED: 2026-11-01
-# SOURCE: local curated policy
+# UPDATED: 2026-12-25
+# SOURCE: locally reviewed ad delivery and measurement hosts, see README.md for sources
 
+DOMAIN,aax-eu.amazon-adsystem.com
+DOMAIN,aax-fe.amazon-adsystem.com
+DOMAIN,aax-us-east.amazon-adsystem.com
+DOMAIN,aax-us-west.amazon-adsystem.com
+DOMAIN,aax.amazon-adsystem.com
 DOMAIN,ad.mi.com
 DOMAIN,ad.qq.com
 DOMAIN,ad.weibo.com
@@ -13,46 +18,65 @@ DOMAIN,adimg.uve.weibo.com
 DOMAIN,adlog.vivo.com.cn
 DOMAIN,adping.qq.com
 DOMAIN,adpm.app.qq.com
+DOMAIN,ads-img-al.xhscdn.com
+DOMAIN,ads-img-bak.xhscdn.com
+DOMAIN,ads-img-qc.xhscdn.com
 DOMAIN,ads-marketing-vivofs.vivo.com.cn
-DOMAIN,ads.microsoft.com
+DOMAIN,ads-video-al.xhscdn.com
+DOMAIN,ads-video-qc.xhscdn.com
 DOMAIN,ads.msn.com
 DOMAIN,ads.oppomobile.com
 DOMAIN,ads.union.jd.com
+DOMAIN,ads3-normal-hl.zijieapi.com
+DOMAIN,ads3-normal-lq.zijieapi.com
 DOMAIN,ads3-normal.zijieapi.com
+DOMAIN,ads5-normal-hl.zijieapi.com
+DOMAIN,ads5-normal-lq.zijieapi.com
+DOMAIN,ads5-normal.zijieapi.com
 DOMAIN,adsdk.vivo.com.cn
 DOMAIN,adservice.google.com
 DOMAIN,adsfile.qq.com
 DOMAIN,adsfs.oppomobile.com
 DOMAIN,adsview.qq.com
 DOMAIN,adsview2.qq.com
+DOMAIN,adv.sec.intl.miui.com
 DOMAIN,adv.sec.miui.com
+DOMAIN,adx.ads.heytapmobi.com
 DOMAIN,adx.ads.oppomobile.com
 DOMAIN,afp.alicdn.com
 DOMAIN,afpapi.alimama.com
 DOMAIN,alitui.weibo.com
+DOMAIN,api.ad.intl.xiaomi.com
 DOMAIN,api.ad.xiaomi.com
 DOMAIN,app-analytics-services.com
 DOMAIN,atanx.alicdn.com
 DOMAIN,biz.weibo.com
 DOMAIN,c-nfa.jd.com
+DOMAIN,cf.iadsdk.apple.com
 DOMAIN,click.simba.taobao.com
 DOMAIN,cm.jd.com
 DOMAIN,cpro.baidu.com
-DOMAIN,e.qq.com
 DOMAIN,gemini.yahoo.com
 DOMAIN,googleads.g.doubleclick-cn.net
+DOMAIN,iadsdk.apple.com
 DOMAIN,jcm.jd.com
-DOMAIN,jzt.jd.com
 DOMAIN,mobads-logs.baidu.com
+DOMAIN,mobads-pre-config.cdn.bcebos.com
 DOMAIN,mobads.baidu.com
+DOMAIN,p3-ad-sign.byteimg.com
+DOMAIN,p6-ad-sign.byteimg.com
+DOMAIN,p9-ad-sign.byteimg.com
 DOMAIN,pagead2.googleadservices-cn.com
 DOMAIN,pagead2.googlesyndication-cn.com
 DOMAIN,pos.baidu.com
 DOMAIN,promote.biz.weibo.cn
 DOMAIN,pubads.g.doubleclick-cn.net
 DOMAIN,redirect.simba.taobao.com
+DOMAIN,s.amazon-adsystem.com
 DOMAIN,sdkapp.uve.weibo.com
-DOMAIN,union.baidu.com
+DOMAIN,sdkconfig.ad.intl.xiaomi.com
+DOMAIN,sdkconfig.ad.xiaomi.com
+DOMAIN,static.ads-twitter.com
 DOMAIN-SUFFIX,adcolony.com
 DOMAIN-SUFFIX,admaster.com.cn
 DOMAIN-SUFFIX,adnxs.com
@@ -82,7 +106,6 @@ DOMAIN-SUFFIX,smaato.net
 DOMAIN-SUFFIX,startappservice.com
 DOMAIN-SUFFIX,tanx.com
 DOMAIN-SUFFIX,tapjoy.com
-DOMAIN-SUFFIX,umengjmacs.com
 DOMAIN-SUFFIX,unityads.unity3d.com
 DOMAIN-SUFFIX,voiceads.cn
 DOMAIN-SUFFIX,vungle.com

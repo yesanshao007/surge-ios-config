@@ -1,10 +1,11 @@
 # NAME: Claude
 # PURPOSE: service-specific routing
 # FORMAT: ruleset-v1
-# UPDATED: 2026-11-01
-# SOURCE: https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls
+# UPDATED: 2026-12-25
+# SOURCE: https://code.claude.com/docs/en/network-config ; https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls
 
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
